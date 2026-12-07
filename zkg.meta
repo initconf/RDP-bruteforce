@@ -1,6 +1,13 @@
 [package]
-description=rdp-bruteforce 
+summary = Detects RDP password guessing from the account names in connection requests.
+description =
+    Raises notices for tool account names (RDP::HotAccount), many requests
+    for one account (RDP::PasswordGuessing) and many accounts or hosts
+    (RDP::BruteforceScan), from the cookie in rdp.log. Counting is done on
+    the manager on a cluster.
+credits = Aashish Sharma, Vern Paxson
 script_dir = scripts
-version = 0.1 
-tags = rdp, bruteforce, scan 
-test_command = ( cd tests && btest -d )
+tags = rdp, bruteforce, password guessing, scan, notice, cluster
+depends =
+    zeek >=8.1.0
+test_command = cd tests && btest -d

@@ -1,0 +1,4 @@
+tests/.tmp/
+tests/.btest.failed.dat
+tests/diag.log
+tests/COVERAGE.missing
